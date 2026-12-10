@@ -2,9 +2,11 @@ from fastapi import FastAPI, Response, status
 
 app = FastAPI(title="Macros App")
 
+
 @app.get("/")
 def read_root():
     return {"message": "Hello, FastAPI"}
+
 
 @app.get("/health")
 def health_check(response: Response):
