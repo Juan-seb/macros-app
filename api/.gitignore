@@ -1,1 +1,13 @@
+# Python
+/src/__pycache__/
+*.py[cod]
+
+# Tool caches
+/src/.pytest_cache/
+/src/.ruff_cache/
+
+# Virtual environments
+.venv/
+
+# Secrets
 .env
