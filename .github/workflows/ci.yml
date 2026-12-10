@@ -10,8 +10,8 @@ defaults:
   run:
     working-directory: api
 jobs:
+  name: api-checks
   build:
-    name: Build and Test
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
