@@ -20,7 +20,20 @@ build-backend = "uv_build"
 
 [tool.ruff]
 line-length = 88
-src = ["api/src"]
+src = ["src"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I"]   # pycodestyle errors, pyflakes, import sorting
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
